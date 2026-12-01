@@ -1,7 +1,4 @@
 OBJECT ORIENTED PROGRAMMING I (OOP1)
-
-Introduction
-
 This repository contains my practical programming exercises for the Object Oriented Programming I (OOP1) course.
 
 The programs demonstrate the application of programming concepts through different practical exercises and problem-solving tasks.
